@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: rgb(29, 190, 61);
+        }
+
+        .main {
+            background-color: yellow;
+            width: 50%;
+            box-shadow: 20px rgb(129, 5, 5);
+            text-align: center;
+            margin: auto;
+        }
+
+        .typ {
+            text-align: center;
+        }
+
+        .cal {
+            text-align: center;
+            padding: 5px;
+        }
+
+        button {
+            border-radius: 8px;
+            width: 22%;
+        }
+
+        input {
+            font-size: large;
+            width: 70%;
+            border-radius: 10px;
+            height: 25px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="heading">
+            <h1 align="center">Calculator</h1>
+        </div>
+        <div class="typ">
+            <input type="" name="" id="inpt">
+        </div>
+        <div class="cal">
+            <button onclick="clr()">clear</button>
+            <button onclick="clrAll()">clear all</button>
+        </div>
+        <div class="cal">
+            <button onclick="buttonclick(9)">9</button>
+            <button onclick="buttonclick(8)">8</button>
+            <button onclick="buttonclick(7)">7</button>
+            <button onclick="buttonclick('+')">+</button>
+        </div>
+        <div class="cal">
+            <button onclick="buttonclick(6)">6</button>
+            <button onclick="buttonclick(5)">5</button>
+            <button onclick="buttonclick(4)">4</button>
+            <button onclick="buttonclick('-')">-</button>
+        </div>
+        <div class="cal">
+            <button onclick="buttonclick(3)">3</button>
+            <button onclick="buttonclick(2)">2</button>
+            <button onclick="buttonclick(1)">1</button>
+            <button onclick="buttonclick('*')">x</button>
+        </div>
+        <div class="cal">
+            <button onclick="buttonclick(0)">0</button>
+            <button onclick="buttonclick('.')">.</button>
+            <button onclick="buttonclick('/')">/</button>
+            <button onclick="equal()">=</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
